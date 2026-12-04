@@ -1,0 +1,19 @@
+std::vector<int> digitize(unsigned long n) 
+{     
+  
+  std::vector<int>wynik;
+  
+if (n == 0){
+  return {0};
+}
+  while (n > 0){
+    n = n/10;
+    wynik.push_back(n%10);
+    
+   
+  
+  }
+  return wynik;
+  
+  
+}
