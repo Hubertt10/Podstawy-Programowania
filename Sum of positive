@@ -1,0 +1,15 @@
+#include <vector>
+
+int positive_sum(const std::vector<int>& vec) {
+  
+  int suma = 0;
+  for (int x : vec){
+    
+    if (x > 0) {
+      suma = suma + x;
+    }
+    
+  }
+  // Your code here
+  return suma;
+}
