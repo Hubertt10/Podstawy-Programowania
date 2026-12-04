@@ -1,0 +1,15 @@
+#include <vector>
+
+int arrayPlusArray(std::vector<int> a, std::vector<int> b) {
+  
+  int suma = 0;
+  for (int x : a){
+    suma = suma + x;
+  }
+  
+  for (int z : b){
+    suma = suma + z;
+  }
+  
+  return suma; // something went wrong
+}
