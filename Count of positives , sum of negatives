@@ -1,0 +1,23 @@
+#include <vector>
+
+std::vector<int> countPositivesSumNegatives(std::vector<int> input)
+{
+    int dodatnie = 0;
+    int ujemne = 0;
+  
+  for (int x : input){
+    if (x>0){
+      dodatnie = dodatnie + 1;
+    } else if(x<0){
+      ujemne = ujemne + x;
+    }
+  }
+  
+  if (input.empty()){
+    return {};
+  }
+  
+  return {dodatnie, ujemne};
+  
+  
+}
