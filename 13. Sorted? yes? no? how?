@@ -1,0 +1,32 @@
+#include <string>
+#include <vector>
+
+std::string is_sorted_and_how(const std::vector<int> &numbers)
+{
+  
+  bool ascending = true;
+  bool descending = true;
+  
+  int poprzedniacyfra = numbers[0];
+  
+  for (int x:numbers){
+    if ( x>poprzedniacyfra)
+      descending = false;
+    
+    if(x<poprzedniacyfra)
+      ascending = false;
+    
+    poprzedniacyfra = x;
+  }
+  
+  if(ascending){
+    return "yes, ascending";
+  }
+  if(descending){
+    return "yes, descending";
+  }
+  else{
+    return "no";
+  }
+  
+}
