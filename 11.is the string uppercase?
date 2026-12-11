@@ -1,0 +1,11 @@
+#include <string>
+
+bool is_uppercase(const std::string &s) {
+  
+  for(char x:s){
+    if (x >='a' && x<='z'){
+      return false;
+    }
+  }
+  return true; // TODO
+}
