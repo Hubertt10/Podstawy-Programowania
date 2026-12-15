@@ -1,0 +1,21 @@
+#include <string>
+
+bool isAnagram(std::string test, std::string original){
+  
+  
+  for(char &x:test){
+    if(isupper(x))
+      x = tolower(x);
+  }
+  
+  for(char &x : original){
+    if(isupper(x))
+      x=tolower(x);
+  }
+  
+  
+  std::sort(test.begin() , test.end());
+  std::sort(original.begin() ,original.end());
+  
+  return test == original;
+}
